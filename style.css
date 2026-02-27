@@ -1,0 +1,846 @@
+*{
+    margin: 0px;
+}
+.Header {
+    background-image: linear-gradient(to right, rgb(225, 189, 189), rgb(180, 180, 230), rgb(180, 221, 180), rgb(223, 166, 166), rgb(218, 213, 205), rgb(211, 176, 211), rgb(206, 206, 168));
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between; /* Push heading left, sign right */
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box; /* Prevent overflow from padding */
+    overflow: hidden; /* Hide accidental overflow */
+}
+.heading {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap; /* Prevent wrapping */
+    color: #e0f7e0;
+}
+.root_container {
+  display: flex;
+  flex-direction: row;
+  min-height: 100vh;
+  
+}
+.emp_dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  
+  width: 250px;
+background-image: linear-gradient(135deg, #fff8f7 0%, #fffae5 50%, #fcfcfd 100%); 
+ justify-content: flex-start;
+  overflow-y: auto;   /* Enables vertical scrolling if content overflows */
+}
+
+.profile_wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Push content to top */
+  padding-top: 20px;           /* Add spacing from top */
+  width: 100%;
+}
+
+.profile_pic {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  margin: 10px auto 20px auto; /* Reduced top margin */
+  display: block;
+}
+.buuton_cen{
+    height:40px;
+    width: 180px;
+    background-color:#00b4d8;
+    border-radius: 10px;
+    margin: 15px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+.button_cen:hover {
+  background-color: #1db5b0;
+  color: white;
+  transform: scale(2.05);
+  transition: all 0.9s ease;
+}
+.avatar {
+      width: 100px;
+      height: 100px;
+      background: #999; /* grey circle */
+      border-radius: 50%;
+      position: relative;
+      overflow: hidden;
+     
+    }
+
+    .avatar::before {
+      content: "";
+      position: absolute;
+      top: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 30px;
+      height: 30px;
+      background: #000;
+      border-radius: 50%; /* head */
+    }
+
+    .avatar::after {
+      content: "";
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 40px;
+      background: #000;
+      border-radius: 50% 50% 0 0; /* shoulders */
+    }
+.managercss {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 20px;
+  background-image: url('https://github.com/parandhaman-g/final_year_project/blob/main/ChatGPT%20Image%20Sep%2022%2C%202025%2C%2011_01_01%20AM.png?raw=true');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  margin: 10px;
+  height: 200px;
+  width: 400px;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.managercss:hover {
+  background-color: #096746;
+  transform: scale(1.05); /* Slightly enlarges the button */
+}
+.contents{
+  display:flex;
+  justify-content: flex-start;
+  background-color: rgb(255, 255, 255);
+  flex-direction: column;
+background-image: linear-gradient(135deg, #ccd5ae , #e9edc9, #fefae0,#faedcd);  
+flex-grow: 1;
+}
+.welcome_note{
+  height: 100px;
+  width: calc(100vw - 266px);
+}
+.information{
+    display: flex;
+    flex-direction: column;
+    
+	min-height:calc(100vh - 100px);
+	width: calc(100vw - 266px);
+background-image: linear-gradient(135deg, #ccd5ae , #e9edc9, #fefae0,#faedcd,#eddcd2,#fff1e6,#dbe7e4,#bcd4e6 ,#bcd4e6);  
+}
+.welcoming{
+  height: 30px;
+  width:auto;
+  margin: 15px;
+  padding: 20px;
+  padding-left: 20px;
+  background-color: rgb(203, 229, 229);
+  border-radius: 30px;
+}
+/*manager_home*/
+.holder{
+    display:flex;
+    flex-direction: column;
+	margin: 50px;
+	margin-top: 30px;
+  background-color: #e0f7e0;
+}
+.upper{
+	padding: 10px;
+}
+.info_showe{
+	
+    height: 50px;
+    width: 200px;
+    background-color: #ade8f4;
+    border-radius: 30px;
+    margin: 15px;
+    padding: 0; /* remove vertical padding */
+    
+    text-align: center;
+    line-height: 30px; /* match the height */
+
+}
+/*attendace container*/
+.chart-container {
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(8px);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #03045e;
+        }
+canvas {
+  width: 100% !important;
+  max-width: 400px;
+  height: 300px !important;
+}
+/*manager_home*/
+.info_show{
+	font-size: large;
+	font-family: Verdana, Geneva, Tahoma, sans-serif;
+	padding: 10px;
+}
+/*loan*/
+.loan{
+	text-align: center;
+	font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+	font-weight: bolder;
+	font-size: 1cm;
+	margin-top: 150px;
+}
+/*ceo Home Page*/
+
+
+/*ceo Salary Page*/
+.payroll_slip{
+    
+    width: 100%;
+    max-width: calc(100vw - 450px);
+    height: auto;
+    background-color: #ffffff;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,200,0.1);
+    margin-left:100px;
+    margin-right:100px;
+    margin-top: 30px;
+    border: 4px solid #ade8f4;
+}
+.pay_slip_head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;  /* ✅ spreads logo and info */
+  align-items: center;             /* ✅ vertically centers both */
+  max-width: calc(100vw - 275px);
+  background-color: #ffffff;
+  border-bottom: 2px solid #38b6ff;
+}
+.pay_slip_logo {
+    display: flex;
+    justify-content: flex-start;  /* ✅ aligns to left */
+    align-items: center;          /* ✅ vertically centers */
+    margin: 10px;
+    background-color: #ffffff;
+    font-weight: bolder;
+}
+.pay_slip_info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;        /* ✅ aligns horizontally to right */
+    margin: 10px;
+    background-color: #ffffff;
+}
+
+.pay_slip_info_line_1{
+    font-size: 20px;
+}
+.pay_slip_info_line_2{
+    font-size: 12px;
+}
+.payslip_employee_detail {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.payslip_employee_detail_heading {
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.payslip_newrow_1 {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 10px;
+}
+
+.payslip_employee_detail_content_row_1,
+.payslip_employee_detail_content_row_2,
+.payslip_employee_detail_content {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.label {
+  width: 160px;
+  text-align: left;
+  font-weight: 500;
+}
+
+.colon {
+  width: 10px;
+  text-align: center;
+}
+
+.value {
+  flex: 1;
+  text-align: left;
+}
+.payslip_newrow_1 {
+    display: flex;
+    justify-content: space-between;  /* ✅ pushes left/right content apart */
+    align-items: center;
+    width: 100%;
+}
+.section_line {
+  border: none;
+  border-top: 2px solid #38b6ff;
+  margin: 20px 0;
+}
+
+.payslip_summary_box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  background-color: #f8f8f8;
+  border-radius: 10px;
+  padding: 16px;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.summary_header {
+  display: contents;
+  font-weight: bold;
+  border-bottom: 2px solid #38b6ff;
+  margin-bottom: 8px;
+}
+
+.summary_row {
+  display: contents;
+  font-size: 16px;
+  padding: 6px 0;
+}
+
+.cell, .header_cell {
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.total .cell {
+  font-weight: bold;
+  background-color: #e0f7e0;
+  border-bottom: none;
+}
+
+.net_pay_box {
+  background-color: #e0f7e0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.net_pay_label {
+  width: 180px;
+}
+
+.net_pay_value {
+  flex: 1;
+}
+/*ceo senoir view portal*/
+.senior_selection {
+  height: 40;
+  width: auto;
+  margin: 15px;
+  margin-top: 5px;
+  padding: 20px;
+  border-radius: 30px;
+
+  display: flex;
+  justify-content: space-evenly; /* evenly distribute buttons */
+  align-items: center;
+  flex-wrap: wrap; /* allows wrapping if needed */
+  gap: 15px; /* consistent spacing between rows (when wrapped) */
+
+  box-sizing: border-box;
+}
+
+.ceo_senior_button {
+  flex: 1; /* each button takes equal space */
+  min-width: 180px; /* prevent shrinking too small */
+  max-width: 220px; /* optional limit for wide screens */
+
+  height: 30px;
+  background-color: #e0f7e0;
+  border-radius: 35px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  white-space: nowrap; /* prevents text wrapping inside buttons */
+}
+
+.ceo_senior_button:hover {
+  background-color: #c8eac8;
+}
+  .employee-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .employee-table thead {
+    background-color: #004080;
+    color: white;
+  }
+
+  .employee-table th,
+  .employee-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .employee-table tbody tr:hover {
+    background-color: #f1f1f1;
+  }
+
+  .employee-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  .employee-table td:first-child {
+    font-weight: 600;
+    color: #333;
+  }
+
+  /*ceo financial view*/
+  /* Layout */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.bg-background {
+  background-color: #f9fafb;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header and Card Backgrounds */
+.bg-card {
+  background-color: #ffffff;
+}
+
+.border-border {
+  border: 1px solid #e5e7eb;
+}
+
+.shadow-sm {
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Typography */
+.text-foreground {
+  color: #111827;
+}
+
+.text-muted-foreground {
+  color: #6b7280;
+}
+
+.text-success {
+  color: #10b981;
+}
+
+.text-warning {
+  color: #f59e0b;
+}
+
+.text-primary {
+  color: #3b82f6;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+}
+
+.text-2xl {
+  font-size: 1.5rem;
+}
+
+.text-3xl {
+  font-size: 1.875rem;
+}
+
+.text-4xl {
+  font-size: 2.25rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.tracking-tight {
+  letter-spacing: -0.015em;
+}
+
+.tracking-wide {
+  letter-spacing: 0.05em;
+}
+
+/* Padding and Margin */
+.p-3 {
+  padding: 0.75rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.p-6 {
+  padding: 1.5rem;
+}
+
+.p-8 {
+  padding: 2rem;
+}
+
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mt-12 {
+  margin-top: 3rem;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+}
+
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.md\:grid-cols-2 {
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.md\:grid-cols-3 {
+  @media (min-width: 768px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.lg\:grid-cols-3 {
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Flex and Alignment */
+.flex {
+  display: flex;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-2 {
+  gap: 0.5rem;
+}
+
+.mr-1 {
+  margin-right: 0.25rem;
+}
+
+/* Rounded and Hover Effects */
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.hover\:shadow-lg:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.transition-shadow {
+  transition: box-shadow 0.3s ease;
+}
+
+.transition-all {
+  transition: all 0.3s ease;
+}
+
+.duration-300 {
+  transition-duration: 300ms;
+}
+
+.hover\:-translate-y-1:hover {
+  transform: translateY(-0.25rem);
+}
+
+/* Gradient Backgrounds */
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-from), var(--tw-gradient-to));
+}
+
+.bg-gradient-to-br {
+  background-image: linear-gradient(to bottom right, var(--tw-gradient-from), var(--tw-gradient-to));
+}
+
+.from-primary {
+  --tw-gradient-from: #3b82f6;
+}
+
+.to-primary\/80 {
+  --tw-gradient-to: rgba(59, 130, 246, 0.8);
+}
+
+.from-success {
+  --tw-gradient-from: #10b981;
+}
+
+.to-success\/80 {
+  --tw-gradient-to: rgba(16, 185, 129, 0.8);
+}
+
+.from-warning {
+  --tw-gradient-from: #f59e0b;
+}
+
+.to-warning\/80 {
+  --tw-gradient-to: rgba(245, 158, 11, 0.8);
+}
+
+.from-accent {
+  --tw-gradient-from: #6366f1;
+}
+
+.to-accent\/80 {
+  --tw-gradient-to: rgba(99, 102, 241, 0.8);
+}
+
+.from-muted {
+  --tw-gradient-from: #9ca3af;
+}
+
+.to-muted\/80 {
+  --tw-gradient-to: rgba(156, 163, 175, 0.8);
+}
+
+.from-primary\/5 {
+  --tw-gradient-from: rgba(59, 130, 246, 0.05);
+}
+
+.to-primary\/10 {
+  --tw-gradient-to: rgba(59, 130, 246, 0.1);
+}
+
+.from-primary\/5 {
+  --tw-gradient-from: rgba(59, 130, 246, 0.05);
+}
+
+.to-success\/5 {
+  --tw-gradient-to: rgba(16, 185, 129, 0.05);
+}
+
+.border-primary\/20 {
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.bg-success\/10 {
+  background-color: rgba(16, 185, 129, 0.1);
+}
+
+.bg-warning\/10 {
+  background-color: rgba(245, 158, 11, 0.1);
+}
+
+.bg-primary\/20 {
+  background-color: rgba(59, 130, 246, 0.2);
+}
+/*end of ceo financial view*/
+
+/*ceo Board of directors*/
+.ceo_bod-min-h-screen {
+  min-height: 100vh;
+}
+
+.ceo_bod-bg-background {
+  background-color: #f9fafb;
+}
+
+.ceo_bod-p-4 {
+  padding: 1rem;
+}
+
+.ceo_bod-md-p-8 {
+  padding: 2rem;
+}
+
+.ceo_bod-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ceo_bod-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.ceo_bod-shadow-lg {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.ceo_bod-card-header {
+  padding: 1.5rem;
+}
+
+.ceo_bod-bg-primary {
+  background-color: #3b82f6;
+}
+
+.ceo_bod-text-primary-foreground {
+  color: #ffffff;
+}
+
+.ceo_bod-rounded-top {
+  border-top-left-radius: 0.75rem;
+  border-top-right-radius: 0.75rem;
+}
+
+.ceo_bod-card-title {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.ceo_bod-card-description {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.ceo_bod-card-content {
+  padding: 1rem;
+}
+
+.ceo_bod-p-0 {
+  padding: 0;
+}
+
+.ceo_bod-table-wrapper {
+  overflow-x: auto;
+}
+
+.ceo_bod-team-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ceo_bod-team-table th,
+.ceo_bod-team-table td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.ceo_bod-team-table th {
+  font-weight: 600;
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+.ceo_bod-team-table td {
+  color: #374151;
+}
+
+.ceo_bod-team-table a {
+  color: #3b82f6;
+  text-decoration: none;
+}
+
+.ceo_bod-team-table a:hover {
+  text-decoration: underline;
+}
+
+.ceo_bod-team-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.ceo_bod-team-table tbody tr:hover {
+  background-color: #f3f4f6;
+}
+/*end of  ceo Board of directors*/

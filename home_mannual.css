@@ -1,0 +1,104 @@
+
+
+.security-demo-header_part{
+    display:flex;
+    flex-direction: row;
+}
+
+.security-demo-header_part_button_container{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 30px;
+    padding-left: 530px;
+}
+
+.security-demo-header_part_button{
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+    font-family: var(--font-primary);
+}
+
+.security-demo-header_part_button_container_button {
+    /* Vibrant Green Glass Gradient */
+    background: linear-gradient(
+        135deg, 
+        rgba(0, 255, 127, 0.4), 
+        rgba(0, 200, 80, 0.25)
+    );
+    
+    /* The Blur Effect */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    
+    /* Bright Green Edge Highlight */
+    border: 1px solid rgba(0, 255, 150, 0.5);
+    
+    /* Outer Glow (Inner Shadow + Outer Shadow) */
+    box-shadow: 
+        inset 0 0 15px rgba(255, 255, 255, 0.2), /* Subtle inner shine */
+        0 8px 20px rgba(0, 200, 80, 0.3);         /* Green-tinted shadow */
+
+    /* Original Properties */
+    color: var(--text-primary);
+    height: 60px;
+    width: 100px;
+    border-radius: 50px;
+    font-size: large;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hover state for extra "pop" */
+.security-demo-header_part_button_container_button:hover {
+    background: rgba(0, 255, 127, 0.5);
+    box-shadow: 0 10px 25px rgba(0, 255, 127, 0.4);
+    transform: scale(1.05);
+}
+
+.quatum_signature_put_and_verify{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgba(21, 21, 23, 0.2);
+    border: solid #17608a 2px;
+    border-radius: 25px;
+    margin-top: 40px;
+}
+
+.quatum_signature_sign_document, .quatum_signature_verify_document{
+    display:flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height :100px;
+    width: 500px;
+    background-color:rgba(34, 189, 203, 0.1);
+    border: solid #1989a2 2px;
+    border-radius: 10px;
+    margin:30px;
+    font-weight: 900;
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: aliceblue;
+}
+
+.quatum_signature_sign_document:hover, 
+.quatum_signature_verify_document:hover {
+    background-color: rgba(34, 189, 203, 0.3); /* Brighter fill */
+    border-color: #22bdcb;                      /* Lighter border */
+    box-shadow: 0 0 20px rgba(34, 189, 203, 0.5); /* Neon glow */
+    cursor: pointer;
+    transform: translateY(-3px);                /* Slight lift */
+    transition: all 0.3s ease-in-out;           /* Smooth animation */
+}
